@@ -13,6 +13,8 @@ Actually worth mentioning!!!!: tGPS from barycentre_earth and get_barycentre are
 
 I didn't realise that get_barycentre ran each of the m files so spent far too long writing a script to run each function. Good way of learning whats happening accidentally! 
 
+So today i effectively worked through each line of each of the matlab functions and now have a decent idea of whats going on. made half a start on translating init_barycentre to python but not enough to add to the file, will do so tomorrow 
+
 
 05/10/2016
 Signed up to github. downloaded and installed desktop version thing and ran through tutorial on each. forked RedOrdBar and played around with the files in python (Enthought- Canopy). Can't get Matlab on mac as poor and not free for student... so left matlab things until i can have both set up
