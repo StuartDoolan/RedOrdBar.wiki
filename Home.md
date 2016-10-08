@@ -2,12 +2,14 @@
 This is infuriating. Need to run matlab on desktop and python on mac as can't install anything on the desktop. Since i cant install either git desktop or git bash i cant update fork to sync with matt's master so will try to sync on mac and hopefully that will work, great start. 
 That was a fun way to spend an hour! did work so should remain synced with matt's master copy from now on
 
-First issue with the actual code: had trouble running barycentre_earth. Inputting tGPS was a pain, seems to take a singe value and then shift units with .s and .ns which are then used in the function, however my base matlab doesn't do anything by putting .ns. Ugly work around by replacing each instance of tgps(1)=tGPS.s with just tGPS
+[[First issue with the actual code: had trouble running barycentre_earth. Inputting tGPS was a pain, seems to take a singe value and then shift units with .s and .ns which are then used in the function, however my base matlab doesn't do anything by putting .ns. Ugly work around by replacing each instance of tgps(1)=tGPS.s with just tGPS
 and every tips(2)= tGPS.ns with tGPS*10^-19. I might be inputting tGPS wrong but can't find a way of checking what an input to a function should 'look' like, so workaround for now
 
-Issues with get_barycentre. Have main variable 'source' and others 'source.alpha' & 'source. delta'. Causes mismatches in size as source is 2x1, so when equating baryinput stuff with source.alpha etc later things got messy. Fix by capitalising the input Source, or other way around. 
+Issues with get_barycentre. Have main variable 'source' and others 'source.alpha' & 'source. delta'. Causes mismatches in size as source is 2x1, so when equating baryinput stuff with source.alpha etc later things got messy. Fix by capitalising the input Source, or other way around.]]
 
 Just found what struct dot notation is. cool. all above is my mess up.
+
+Actually worth mentioning!!!!: tGPS from barycentre_earth and get_barycentre are not interchangeable, earth one is a structure, other is vector (normally with tonne of entries) which causes issues with script. to run all in one script need to be wary of name. (No it isn't, i'm an idiot... but at least i got it running! literally none of the things i said mattered..)
 
 
 05/10/2016
