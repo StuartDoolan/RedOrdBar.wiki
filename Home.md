@@ -5,6 +5,8 @@ That was a fun way to spend an hour! did work so should remain synced with matt'
 First issue with the actual code: had trouble running barycentre_earth. Inputting tGPS was a pain, seems to take a singe value and then shift units with .s and .ns which are then used in the function, however my base matlab doesn't do anything by putting .ns. Ugly work around by replacing each instance of tgps(1)=tGPS.s with just tGPS
 and every tips(2)= tGPS.ns with tGPS*10^-19. I might be inputting tGPS wrong but can't find a way of checking what an input to a function should 'look' like, so workaround for now
 
+Issues with get_barycentre. Have main variable 'source' and others 'source.alpha' & 'source. delta'. Causes mismatches in size as source is 2x1, so when equating baryinput stuff with source.alpha etc later things got messy. Fix by capitalising the input Source, or other way around. 
+
 
 05/10/2016
 Signed up to github. downloaded and installed desktop version thing and ran through tutorial on each. forked RedOrdBar and played around with the files in python (Enthought- Canopy). Can't get Matlab on mac as poor and not free for student... so left matlab things until i can have both set up
