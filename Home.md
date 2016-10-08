@@ -11,6 +11,8 @@ Just found what struct dot notation is. cool. all above is my mess up.
 
 Actually worth mentioning!!!!: tGPS from barycentre_earth and get_barycentre are not interchangeable, earth one is a structure, other is vector (normally with tonne of entries) which causes issues with script. to run all in one script need to be wary of name. (No it isn't, i'm an idiot... but at least i got it running! literally none of the things i said mattered..)
 
+I didn't realise that get_barycentre ran each of the m files so spent far too long writing a script to run each function. Good way of learning whats happening accidentally! 
+
 
 05/10/2016
 Signed up to github. downloaded and installed desktop version thing and ran through tutorial on each. forked RedOrdBar and played around with the files in python (Enthought- Canopy). Can't get Matlab on mac as poor and not free for student... so left matlab things until i can have both set up
