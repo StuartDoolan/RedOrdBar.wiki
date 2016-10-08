@@ -1,6 +1,9 @@
 08/10/2016
-This is infuriating. Need to run matlab on desktop, python on mac as can't install anything on the desktop. Since i cant install either git desktop or git bash i cant update fork to sync with matt's master so will try to sync on mac and hopefully that will work, great start. 
+This is infuriating. Need to run matlab on desktop and python on mac as can't install anything on the desktop. Since i cant install either git desktop or git bash i cant update fork to sync with matt's master so will try to sync on mac and hopefully that will work, great start. 
 That was a fun way to spend an hour! did work so should remain synced with matt's master copy from now on
+
+First issue with the actual code: had trouble running barycentre_earth. Inputting tGPS was a pain, seems to take a singe value and then shift units with .s and .ns which are then used in the function, however my base matlab doesn't do anything by putting .ns. Ugly work around by replacing each instance of tgps(1)=tGPS.s with just tGPS
+and every tips(2)= tGPS.ns with tGPS*10^-19. I might be inputting tGPS wrong but can't find a way of checking what an input to a function should 'look' like, so workaround for now
 
 
 05/10/2016
