@@ -1,3 +1,6 @@
+13/10/2016
+spent about 4hours trying a million different ways of importing the efile to my script, failed completely and utterly... 
+ 
 08/10/2016
 This is infuriating. Need to run matlab on desktop and python on mac as can't install anything on the desktop. Since i cant install either git desktop or git bash i cant update fork to sync with matt's master so will try to sync on mac and hopefully that will work, great start. 
 That was a fun way to spend an hour! did work so should remain synced with matt's master copy from now on
