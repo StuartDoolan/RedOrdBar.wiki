@@ -1,3 +1,6 @@
+14/10/2016
+have tried numpy.genfromtxt, numpy.loadtxt, numpy.fromregex, open(file, r) then various for/while loops stripping comments, header and reading in data. Cannot manage to separate the useful date into something i can actually play with. think the file opened in python collapses the 10 main variable into 3 layered columns for some reason, causing all sorts of havoc. May be easier to change data type in matlab before sending over (except i don't have matlab on my computer...). 
+
 13/10/2016
 spent about 4hours trying a million different ways of importing the efile to my script, failed completely and utterly... 
  
