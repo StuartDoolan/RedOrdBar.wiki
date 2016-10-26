@@ -1,3 +1,6 @@
+26/10/2016
+Across last week have spent shocking amount of time on translating these m files. Received code off matt to import data which i struggled with. Have since managed to get files mostly to work, some numbers are a little suspect and definitely need to update the comments which are currently mostly copy pasted. Will also change some scripts to functions, or possibly just have them all in one giant file. Should discuss with matt today hopefully!
+
 14/10/2016
 have tried numpy.genfromtxt, numpy.loadtxt, numpy.fromregex, open(file, r) then various for/while loops stripping comments, header and reading in data. Cannot manage to separate the useful date into something i can actually play with. think the file opened in python collapses the 10 main variable into 3 layered columns for some reason, causing all sorts of havoc. May be easier to change data type in matlab before sending over (except i don't have matlab on my computer...). 
 have sketch program which i'm fairly confident would work if i could get the file in a form i can handle
